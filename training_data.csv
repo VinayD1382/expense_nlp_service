@@ -1,0 +1,247 @@
+merchant,description,category
+Pizza Hut,Pizza meal,Dining
+Domino’s Pizza,Online order,Dining
+Behrouz Biryani,Biryani delivery,Dining
+Faasos,Quick meal order,Dining
+EatSure,Online food combo,Dining
+Cafe Coffee Day,Hot beverages,Dining
+The Belgian Waffle Co.,Dessert purchase,Dining
+Haldirams,Snacks and sweets,Dining
+Barista,Coffee and snacks,Dining
+Chai Point,Tea and snacks,Dining
+Uber Eats,Food delivery,Dining
+Swiggy Instamart,Instant food delivery,Dining
+Wow! Momo,Momo order,Dining
+Box8,Meal box order,Dining
+Biryani Blues,Biryani meal,Dining
+Zaza Wraps,Rolls and wraps order,Dining
+Subway India,Sandwich purchase,Dining
+Cafe Mocha,Beverage and food,Dining
+FreshMenu,Meal delivery,Dining
+Keventers,Milkshake purchase,Dining
+Rapido Auto,Ride booking,Transport
+Meru Cabs,Cab service,Transport
+Ola Outstation,Long-distance cab ride,Transport
+Uber Rentals,Hourly cab rental,Transport
+RedBus Online,Bus travel ticket,Transport
+Abhibus,Online bus booking,Transport
+IndiGo Airlines,Flight ticket,Transport
+SpiceJet,Domestic flight booking,Transport
+Vistara,Air travel,Transport
+GoAir,Flight booking,Transport
+IOCL,Fuel refill,Transport
+Reliance Petrol Pump,Vehicle refueling,Transport
+IndianOil Fuel Station,Petrol purchase,Transport
+Metro Rail,Metro travel fare,Transport
+BMTC,City bus fare,Transport
+Ola Electric,Scooter charging,Transport
+Yulu,Electric bike rental,Transport
+Shell India,Fuel station,Transport
+Total Energies,Diesel purchase,Transport
+Himalaya Store,Medicinal products,Healthcare
+Medlife,Online medicine order,Healthcare
+Apollo Diagnostics,Lab test booking,Healthcare
+Thyrocare,Health checkup,Healthcare
+PharmEasy,Medicine delivery,Healthcare
+Care Pharmacy,Healthcare purchase,Healthcare
+Max Healthcare,Hospital visit,Healthcare
+Fortis Pharmacy,Medical store,Healthcare
+AIIMS Hospital,Consultation charges,Healthcare
+Dr Lal PathLabs,Pathology tests,Healthcare
+Reliance Freshmart,Grocery order,Groceries
+Big Basket,Online grocery order,Groceries
+Nature’s Basket,Premium groceries,Groceries
+Star Bazaar,Food essentials,Groceries
+Vishal Mega Mart,Household groceries,Groceries
+Smart Bazaar,Daily items,Groceries
+Spencer Retail,Grocery purchase,Groceries
+Jiomart,Online grocery shopping,Groceries
+Nilgiris,Milk and bread,Groceries
+Metro Wholesale,Wholesale groceries,Groceries
+H&M,Fashion wear,Shopping
+Zara,Clothing purchase,Shopping
+Pantaloons,Garments and accessories,Shopping
+Decathlon,Sports equipment,Shopping
+Levi’s,Denim clothing,Shopping
+Allen Solly,Men’s fashion,Shopping
+Bata,Footwear shopping,Shopping
+Woodland,Shoes and accessories,Shopping
+Puma,Sportswear,Shopping
+Adidas,Sports clothing,Shopping
+Netflix India,Streaming subscription,Entertainment
+Amazon Prime Video,Movie and series streaming,Entertainment
+Zee5,OTT platform subscription,Entertainment
+SonyLIV,Streaming service,Entertainment
+Gaana,Music app subscription,Entertainment
+Wynk Music,Music streaming,Entertainment
+Aha Video,Regional streaming,Entertainment
+BookMyShow Live,Event booking,Entertainment
+INOX,Movie ticket purchase,Entertainment
+PVR Cinemas,Movie ticket booking,Entertainment
+Tata Power Delhi,Electricity payment,Utilities
+Adani Electricity,Bill payment,Utilities
+Torrent Power,Electric bill,Utilities
+Jio Fiber,Internet service,Utilities
+Airtel Xstream,Broadband recharge,Utilities
+BSNL Landline,Telephone bill,Utilities
+Vodafone Idea Ltd,Mobile recharge,Utilities
+Paytm Postpaid,Recharge and bill,Utilities
+MobiKwik,Wallet payment,Utilities
+Freecharge,Bill payment,Utilities
+SBI Credit Card,Credit card payment,Finance
+HDFC Securities,Investment transaction,Finance
+ICICI Prudential,Insurance premium,Finance
+Bajaj Finance,Loan EMI payment,Finance
+Axis Mutual Fund,Investment payment,Finance
+Groww App,Investment deposit,Finance
+Zerodha,Trading account transaction,Finance
+Paytm Bank,UPI transfer,Finance
+PhonePe Wallet,Fund transfer,Finance
+Google Pay India,Online transaction,Finance
+JustDial,Local service booking,Services
+Urban Company,Home service,Services
+Housejoy,Home cleaning,Services
+NoBroker,Packing and moving,Services
+Sulekha,Home repair service,Services
+OYO Life,Room booking,Travel
+Agoda,Hotel reservation,Travel
+Cleartrip,Flight and hotel booking,Travel
+Trivago,Hotel comparison,Travel
+GoAirlines,Flight booking,Travel
+Yatra,Travel agency booking,Travel
+SpiceJet Cargo,Freight booking,Travel
+IRCTC Tourism,Travel package,Travel
+AirAsia India,Domestic flight booking,Travel
+Vistara Airlines,Airline ticket,Travel
+Dominos,Pizza order,Dining
+Swiggy,Food delivery,Dining
+Zomato,Online food delivery,Dining
+KFC,Fast food meal,Dining
+McDonald's,Burger meal,Dining
+Starbucks,Coffee and snacks,Dining
+Barbeque Nation,Buffet restaurant,Dining
+Burger King,Fast food restaurant,Dining
+CCD,Coffee purchase,Dining
+Subway,Sandwich meal,Dining
+Uber,Cab ride,Transport
+Ola,Auto fare,Transport
+Rapido,Bike taxi fare,Transport
+RedBus,Bus booking,Transport
+IRCTC,Train booking,Transport
+BPCL,Fuel station,Transport
+HP Petrol Pump,Fuel purchase,Transport
+Shell,Petrol or diesel refill,Transport
+DMart,Grocery shopping,Groceries
+Reliance Fresh,Vegetables purchase,Groceries
+SUPERMART,Daily essentials,Groceries
+Big Bazaar,Household groceries,Groceries
+Spencer’s,Grocery and snacks,Groceries
+More Supermarket,Monthly groceries,Groceries
+Amazon Pantry,Online grocery order,Groceries
+Netflix,Monthly subscription,Entertainment
+PVR,Movie ticket,Entertainment
+BookMyShow,Event or movie ticket,Entertainment
+Spotify,Music subscription,Entertainment
+YouTube Premium,Video streaming,Entertainment
+Disney+ Hotstar,OTT subscription,Entertainment
+Amazon Prime,Streaming and delivery membership,Entertainment
+Myntra,Clothing purchase,Shopping
+Amazon,Online product order,Shopping
+Flipkart,Electronics or clothing,Shopping
+Ajio,Apparel or accessories,Shopping
+Nykaa,Beauty or personal care,Shopping
+Croma,Electronics shopping,Shopping
+Tata Cliq,Lifestyle products,Shopping
+Lifestyle Stores,Clothing and accessories,Shopping
+Reliance Digital,Gadget or electronics purchase,Shopping
+Apollo Pharmacy,Medicines or health items,Healthcare
+NetMeds,Online medicine purchase,Healthcare
+1mg,Medical products,Healthcare
+MedPlus,Medicine or health supplements,Healthcare
+Fortis Hospital,Consultation or treatment,Healthcare
+Max Hospital,Medical expenses,Healthcare
+Tata Power,Electricity bill payment,Utilities
+BSNL,Mobile or broadband recharge,Utilities
+Airtel,Mobile recharge or Wi-Fi,Utilities
+Jio,Data recharge,Utilities
+Vodafone Idea,Postpaid bill payment,Utilities
+Paytm,Bill payment or wallet top-up,Utilities
+PhonePe,Money transfer,Utilities
+Google Pay,UPI transaction,Utilities
+Axis Bank,Debit or credit transaction,Finance
+HDFC Bank,Account transfer,Finance
+ICICI Bank,Credit card bill payment,Finance
+SBI Bank,ATM or transfer,Finance
+LIC,Life insurance premium,Finance
+UrbanClap,Home cleaning or service,Services
+OYO Rooms,Hotel booking,Travel
+MakeMyTrip,Flight or hotel booking,Travel
+Goibibo,Travel booking,Travel
+EaseMyTrip,Flight or train booking,Travel
+IRCTC Catering,Food during train journey,Travel
+Air India,Airline ticket,Travel
+KFC India,Chicken bucket order,Dining
+Dominos India,Pizza delivery meal,Dining
+Burger King India,Whopper combo,Dining
+Chai Sutta Bar,Tea and snacks,Dining
+A2B Restaurant,South Indian meal,Dining
+Wow China,Noodles and fried rice,Dining
+Tea Time,Milk tea purchase,Dining
+Frozen Bottle,Milkshake drink,Dining
+More Retail,Daily essentials purchase,Groceries
+Reliance Fresh Store,Vegetables and milk order,Groceries
+D Mart Supermarket,Monthly groceries shopping,Groceries
+Spencer SuperMarket,Snacks and daily home items,Groceries
+FoodWorld,Household purchase,Groceries
+Heritage Fresh,Milk and curd purchase,Groceries
+FreshToHome,Meat delivery order,Groceries
+Lulu Hypermarket,Groceries and home products,Groceries
+Westside Clothing,Men and women apparel,Shopping
+Max Fashion,Clothing and accessories,Shopping
+Reliance Trends,Clothing purchase,Shopping
+Fastrack Store,Watches purchase,Shopping
+Vijay Sales,Electronics shopping,Shopping
+Samsung Store,Mobile accessories,Shopping
+Boat Lifestyle,Audio product purchase,Shopping
+HP World,Laptop accessories,Shopping
+Ola Cabs,Local ride booking,Transport
+Uber Auto,Auto ride charge,Transport
+Rapido Bike,Bike taxi service,Transport
+RedBus App,Online bus ticket,Transport
+Yulu Miracle,E-bike rental,Transport
+Indian Railways,Train ticket booking,Transport
+IOCL Petrol Pump,Fuel refill,Transport
+HPCL Fuel Station,Diesel refill,Transport
+Tata Play,Broadband subscription payment,Utilities
+Airtel Broadband,Monthly WiFi bill,Utilities
+Jio Postpaid,Mobile bill payment,Utilities
+BWSSB,Water bill payment,Utilities
+BESCOM,Electricity bill payment,Utilities
+ACT Fibernet,Internet bill,Utilities
+SBI Card,Credit card EMI payment,Finance
+ICICI Lombard,Insurance premium payment,Finance
+Bajaj Finserv,Loan repayment,Finance
+Axis Direct,Investment account deposit,Finance
+Paytm Payments Bank,UPI money transfer,Finance
+PhonePe UPI,Fund transfer,Finance
+Apollo Clinic,Health checkup consultation,Healthcare
+CloudNine Hospital,Doctor appointment,Healthcare
+MedPlus Online,Medicine order,Healthcare
+MakeMyTrip India,Flight ticket booking,Travel
+OYO Rooms India,Hotel booking,Travel
+RedRail IRCTC,Train travel reservation,Travel
+Shivaji Military Hotel, Donne Biryani order, Dining
+VV Puram Food Street, Snacks & tiffin purchase, Dining
+CTR Shri Sagar, Benne dosa order, Dining
+MTR Lalbagh, Breakfast & meals, Dining
+Vidyarthi Bhavan, Dosa order, Dining
+New Krishna Bhavan, Breakfast items, Dining
+Hotel RRR Mysore, Veg meals, Dining
+Empire Restaurant, Biryani & grill, Dining
+Nandhini Deluxe, Andhra meals, Dining
+A2B Adyar Ananda Bhavan, Meals & sweets, Dining
+ANNAPORNESHWARI, Meals,Dining
+BEScOM,,Utilities
+PVR Orion Mall,,Entertainment
+Amazon Prime,,Entertainment
+PharmEasy,,Healthcare
